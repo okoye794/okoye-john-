@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Okoye John Chukwuemeka | Frontend Designer &amp; Visual Artist</title>
+  <meta name="description" content="I build premium frontend websites and design striking flyers &amp; posters. High-end digital experiences that convert." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo" aria-label="Home">
+        <span class="logo-mark">OJ</span>
+        <span class="logo-text">Okoye<span class="logo-accent">.</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="home">
+    <div class="hero-bg">
+      <div class="mesh-blob blob-1"></div>
+      <div class="mesh-blob blob-2"></div>
+      <div class="mesh-blob blob-3"></div>
+    </div>
+    <div class="hero-content container">
+      <div class="hero-intro">
+        <span class="kicker reveal">Hello, I&#8217;m Okoye John Chukwuemeka.</span>
+        <h1 class="reveal">
+          I design <span class="text-gradient">digital experiences</span><br>
+          and <span class="text-gradient">visual identities.</span>
+        </h1>
+        <p class="hero-sub reveal">
+          Frontend websites that feel alive. Flyers and posters that stop the scroll.
+          Premium design for ambitious brands.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#work" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Let&#8217;s Talk</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-card card-1">
+          <div class="card-glare"></div>
+          <div class="card-content">
+            <span class="card-tag">Web Design</span>
+            <h3>E-Commerce Platform</h3>
+            <p>Premium retail experience</p>
+          </div>
+        </div>
+        <div class="hero-card card-2">
+          <div class="card-glare"></div>
+          <div class="card-content">
+            <span class="card-tag">Graphic Design</span>
+            <h3>Event Flyer</h3>
+            <p>Bold visual campaign</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator reveal">
+      <div class="scroll-line"></div>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-image">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder">Portrait</div>
+          </div>
+          <div class="about-stat stat-wrap-1">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Years</span>
+          </div>
+          <div class="about-stat stat-wrap-2">
+            <span class="stat-number">100+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-head">
+            <span class="section-kicker">About Me</span>
+            <h2>Crafting interfaces<br>that leave a mark.</h2>
+          </div>
+          <p class="about-lead">
+            I&#8217;m a frontend designer and visual artist based in Nigeria. I build responsive, high-performance websites and design flyers, posters, and brand visuals that command attention.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <strong>Frontend Development</strong>
+              <span>HTML5, CSS3, JavaScript, React, Tailwind, Web Accessibility</span>
+            </div>
+            <div class="detail-item">
+              <strong>Visual Design</strong>
+              <span>Flyers, Posters, Brand Identity, Social Media Assets, Print Design</span>
+            </div>
+            <div class="detail-item">
+              <strong>Specialty</strong>
+              <span>Premium digital experiences with advanced motion &amp; interaction design</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">Selected Work</span>
+        <h2>Designs built to perform.</h2>
+        <p class="section-sub reveal">A mix of frontend builds and print campaigns.</p>
+      </div>
+      <div class="work-grid reveal">
+        <!-- Project 1 -->
+        <article class="work-card tilt-card" data-tilt>
+          <div class="work-media">
+            <div class="work-image web-img"></div>
+            <div class="work-overlay">
+              <span class="work-category">Web Design</span>
+              <h3 class="work-title">Lumina E-Commerce</h3>
+              <span class="work-meta">React · Tailwind · Framer Motion</span>
+            </div>
+            <a href="#" class="work-link">View Case Study <span class="arrow">&#8594;</span></a>
+          </div>
+        </article>
+        <!-- Project 2 -->
+        <article class="work-card tilt-card" data-tilt>
+          <div class="work-media">
+            <div class="work-image flyer-img"></div>
+            <div class="work-overlay">
+              <span class="work-category">Graphic Design</span>
+              <h3 class="work-title">Neon Night Festival</h3>
+              <span class="work-meta">Event Flyer · Print Design</span>
+            </div>
+            <a href="#" class="work-link">View Case Study <span class="arrow">&#8594;</span></a>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="work-card tilt-card" data-tilt>
+          <div class="work-media">
+            <div class="work-image web-img"></div>
+            <div class="work-overlay">
+              <span class="work-category">Web Design</span>
+              <h3 class="work-title">Zenith SaaS Dashboard</h3>
+              <span class="work-meta">Next.js · TypeScript · Charts</span>
+            </div>
+            <a href="#" class="work-link">View Case Study <span class="arrow">&#8594;</span></a>
+          </div>
+        </article>
+        <!-- Project 4 -->
+        <article class="work-card tilt-card" data-tilt>
+          <div class="work-media">
+            <div class="work-image poster-img"></div>
+            <div class="work-overlay">
+              <span class="work-category">Graphic Design</span>
+              <h3 class="work-title">Urban Street Poster</h3>
+              <span class="work-meta">Poster · Typography · Print</span>
+            </div>
+            <a href="#" class="work-link">View Case Study <span class="arrow">&#8594;</span></a>
+          </div>
+        </article>
+        <!-- Project 5 -->
+        <article class="work-card tilt-card" data-tilt>
+          <div class="work-media">
+            <div class="work-image web-img"></div>
+            <div class="work-overlay">
+              <span class="work-category">Web Design</span>
+              <h3 class="work-title">Aura Creative Agency</h3>
+              <span class="work-meta">Vue.js · GSAP · ScrollMagic</span>
+            </div>
+            <a href="#" class="work-link">View Case Study <span class="arrow">&#8594;</span></a>
+          </div>
+        </article>
+        <!-- Project 6 -->
+        <article class="work-card tilt-card" data-tilt>
+          <div class="work-media">
+            <div class="work-image flyer-img"></div>
+            <div class="work-overlay">
+              <span class="work-category">Graphic Design</span>
+              <h3 class="work-title">Summer Concert Flyer</h3>
+              <span class="work-meta">Flyer · Social Kit · Digital</span>
+            </div>
+            <a href="#" class="work-link">View Case Study <span class="arrow">&#8594;</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">What I Offer</span>
+        <h2>Two disciplines, one standard.</h2>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="service-icon">&#x2261;</div>
+          <h3>Frontend Web Design</h3>
+          <p>Responsive, accessible, pixel-perfect websites built with modern frontend technology. From landing pages to full web applications.</p>
+          <ul class="service-list">
+            <li>Custom frontend development</li>
+            <li>Responsive &amp; mobile-first</li>
+            <li>Performance optimization</li>
+            <li>Animations &amp; micro-interactions</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#x1F4F0;</div>
+          <h3>Flyer &amp; Poster Design</h3>
+          <p>Eye-catching print and digital campaigns. Flyers, posters, and visual assets that stop the scroll and drive results.</p>
+          <ul class="service-list">
+            <li>Event flyers &amp; posters</li>
+            <li>Promotional print design</li>
+            <li>Social media assets</li>
+            <li>Brand-aligned visuals</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">&#x1F4BB;</div>
+          <h3>Brand Identity</h3>
+          <p>Logos, color systems, typography, and visual guidelines that give your brand a premium, cohesive presence everywhere.</p>
+          <ul class="service-list">
+            <li>Logo design</li>
+            <li>Brand style guides</li>
+            <li>Visual systems</li>
+            <li>Print &amp; digital assets</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="contact-bg">
+      <div class="mesh-blob blob-c1"></div>
+      <div class="mesh-blob blob-c2"></div>
+    </div>
+    <div class="container">
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <div class="section-head">
+            <span class="section-kicker">Get In Touch</span>
+            <h2>Let&#8217;s build something<br>exceptional.</h2>
+          </div>
+          <p class="contact-intro reveal">
+            I&#8217;m currently available for frontend projects and design commissions. Whether you need a website, a flyer campaign, or a full brand identity — let&#8217;s talk.
+          </p>
+          <div class="contact-methods reveal">
+            <div class="contact-method">
+              <span class="method-icon">&#x2709;</span>
+              <div>
+                <strong>Email</strong>
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=okoyej010@gmail.com&amp;su=Project%20Inquiry" target="_blank" rel="noopener">okoyej010@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="method-icon">&#x260E;</span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+2348149827912">08149827912</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="method-icon">&#x1F4E4;</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/2348149827912" target="_blank" rel="noopener">Chat on WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          <div class="socials reveal">
+            <a href="#" class="social-link">Twitter</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Behance</a>
+            <a href="#" class="social-link">LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="project">Project Type</label>
+              <select id="project" name="project" required>
+                <option value="">Select a service</option>
+                <option value="website">Frontend Website</option>
+                <option value="flyer">Flyer / Poster Design</option>
+                <option value="branding">Brand Identity</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner reveal">
+      <div class="footer-logo">
+        <span class="logo-mark">OJ</span>
+        <span class="logo-text">Okoye<span class="logo-accent">.</span></span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Okoye John Chukwuemeka. All rights reserved.</p>
+      <p class="footer-note reveal">Designed &amp; built with &#10084;&#xFE0F; for premium brands.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
